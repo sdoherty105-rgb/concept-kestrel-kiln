@@ -2,7 +2,7 @@
   "name": "concept-kestrel-kiln",
   "version": "0.1.0",
   "private": true,
-  "description": "Kestrel & Kiln \u2014 a fictional artisan bakery concept by OFF/SHIFT Studio.",
+  "description": "Kestrel & Kiln — a fictional artisan bakery concept by OFF/SHIFT Studio.",
   "scripts": {
     "dev": "next dev",
     "build": "mkdir -p public/fonts && cp src/fonts/*.woff2 public/fonts/ && next build",
@@ -15,7 +15,7 @@
     "qa": "npm run lint && npm run contrast -- --strict && npm run build && npm test"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "^1.20.13",
+    "@opennextjs/cloudflare": "^1.21.2",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
@@ -33,7 +33,7 @@
     "sharp": "^0.35.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "wrangler": "^4.152.0"
+    "wrangler": "^4.177.0"
   },
   "browserslist": [
     "chrome >= 111",
